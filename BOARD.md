@@ -15,9 +15,9 @@ python3 scripts/stats.py --days 7   # 出周报
 
 | 书名 | 进度 | 读到 | 累计词数 | 累计查词 | 密度 | 阶段参考 |
 |---|---|---:|---:|---:|---:|---:|
-| The Murder of Roger Ackroyd | 81.3% | Chapter 20 | 59,963 | 200 查 / 261 留 | 3.3 /千词 | ≤ 4.0 |
+| The Murder of Roger Ackroyd | 87.4% | Chapter 22 | 64,561 | 200 查 / 269 留 | 3.1 /千词 | ≤ 4.0 |
 
-读完 20 章，剩 7 章 / 约 15k 词。
+读完 22 章，剩 5 章 / 约 10k 词。
 
 ---
 
@@ -35,7 +35,7 @@ python3 scripts/stats.py --days 7   # 出周报
 | 2026-11-25 | Roger Ackroyd | 61.7→65.4% | 2,760 | 26 | 0 / — | 16 |  |  | Ch16 16 条绿标；Ch17 开头 2 条未记 |
 | 2026-11-26 | Roger Ackroyd | 66.2→70.9% | 3,510 | 31 | 1 / — | 15 |  |  | Ch17 19 条标记；1 查 + 1 整段 |
 | 2026-11-27 | Roger Ackroyd | 70.9→75.2% | 3,275 | 27 | 2 / — | 14 |  |  | Ch18 读完 + Ch19 约一半；自动行把 Ch19 算成整章，已按半章修正 |
-| 2026-11-28 | Roger Ackroyd | 75.7→81.3% | 4,162 | 49 | 0 / — | 12 |  |  |  |
+| 2026-11-28 | Roger Ackroyd | 75.7→87.4% | 8,760 | 59 | 0 / — | 20 |  |  |  |
 
 > 基线周只观察。从 Chapter 4 起曾试用「读时先标、章末再挑词」的方法；它是可选读法，不设每章查词数。
 
@@ -55,7 +55,7 @@ python3 scripts/stats.py --days 7   # 出周报
 
 | 📥 排队（参考） | 📖 在读（主线当前一本） | ✅ 本周读完 | 🗄 已放下（不设配额） |
 |---|---|---|---|
-| Cards on the Table | **The Murder of Roger Ackroyd** 75.2% | The Magic Finger、The Giraffe and the Pelly and Me | — |
+| Cards on the Table | **The Murder of Roger Ackroyd** 87.4% | The Magic Finger、The Giraffe and the Pelly and Me | — |
 | Endless Night | | | |
 
 > 换书池：[SHELF.md](SHELF.md) — 微信读书 40 个书单里筛出的 61 本英文原著候选（读过 / 未读、阶段、Lexile）。
@@ -88,7 +88,9 @@ python3 scripts/stats.py --days 7   # 出周报
 | Ch18 Charles Kent | 1,828 | 11 | 6.0 | ✅ |
 | Ch19 Flora Ackroyd | 2,893 | 8 | 2.8 | ✅ |
 | Ch20 Miss Russell | 3,081 | 9 | 2.9 | ✅ |
-| Ch21–Ch27 | ~15,000 | 按阅读感受 | — | 未开始 |
+| Ch21 The Paragraph in the Paper | 2,213 | 7 | 3.2 | ✅ |
+| Ch22 Ursula’s Story | 2,386 | 1 | 0.4 | ✅ |
+| Ch23–Ch27 | ~10,400 | 按阅读感受 | — | 未开始 |
 
 **本阶段观察**：查词密度、阅读速度和未查标记只用于回看趋势，不作目标线或过关条件；未查标记不能推算全文词汇覆盖率。
 
@@ -146,7 +148,7 @@ python3 scripts/stats.py --days 7   # 出周报
 
 | 阶段 | 回顾时间 | 词数（参考） | 密度（参考） | 速度（参考） | 感受 / 下一步 |
 |---|---|---:|---:|---:|---|---|
-| P1 | 2027-05-31 | 55.8k / 275k | 13.4 → 4.0 | 49 → 110 |  |  |
-| P2 | 2027-11-30 | 0 / 402k |  |  |  |  |
-| P3 | 2028-05-31 | 0 / 524k |  |  |  |  |
-| P4 | 2028-11-30 | 0 / 400k |  |  |  |  |
+| P1 | 2027-05-31 | 60.0k / 295k | 13.4 → 4.0 | 49 → 110 |  |  |
+| P2 | 2027-11-30 | 0 / 497k |  |  |  |  |
+| P3 | 2028-05-31 | 0 / 530k |  |  |  |  |
+| P4 | 2028-11-30 | 0 / 439k |  |  |  |  |

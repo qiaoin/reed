@@ -2,7 +2,7 @@
 
 > 由 `weread_sync.py` 自动生成。查到就改成黄色，下次同步会从这里消失。
 > 只列词/短语；整句或整段标记不计入。
-> 当前 261 个。
+> 当前 269 个。
 
 ## The Murder of Roger Ackroyd · Chapter 10 The Parlourmaid
 
@@ -183,6 +183,20 @@
 - detour
 - resemblance
 - succession
+
+## The Murder of Roger Ackroyd · Chapter 21 The Paragraph in the Paper
+
+- elaborate
+- spontaneously
+- martyrdom
+- inflicted
+- omniscient
+- reunion
+- promenade
+
+## The Murder of Roger Ackroyd · Chapter 22 Ursula’s Story
+
+- grasped
 
 ## The Murder of Roger Ackroyd · Chapter 5 Murder
 

@@ -35,7 +35,7 @@ Five Little Pigs 630L · Appointment with Death 680L · Murder on the Links 730L
 
 ### P1 · 阿加莎冲刺（18 本）
 
-其中 4 本已在计划内（Roger Ackroyd 在读、Cards on the Table、Endless Night、Crooked House），其余 14 本是替换位。
+其中 4 本已在计划内（Roger Ackroyd 在读、Cards on the Table、Endless Night、Dark Matter），其余 14 本是替换位。
 
 | 书名 | 中文 | 作者 | Lexile | 词数 | 状态 | 英文版 | 备注 |
 |---|---|---|---:|---:|---|---|---|
@@ -47,8 +47,8 @@ Five Little Pigs 630L · Appointment with Death 680L · Murder on the Links 730L
 | Appointment with Death | 死亡约会 | Agatha Christie | 680L | 55k | 中文读完 | 无 | 密闭考古营地 |
 | Cards on the Table | 牌中牌 | Agatha Christie | 680L | 60k | 未读 | 无 | 四侦探四嫌疑人；已在计划 |
 | Endless Night | 无尽长夜 | Agatha Christie | 700L | 70k | 未读 | 无 | 哥特；非系列；已在计划 |
-| Crooked House | 畸形屋 | Agatha Christie | 700L | 70k | 未读 | 无 | 家族密室；已在计划 |
-| The Murder of Roger Ackroyd | 罗杰疑案 | Agatha Christie | 700L | 75k | 英文在读 81.3% | 有 | 进行中；不可靠叙述 |
+| Crooked House | 畸形屋 | Agatha Christie | 700L | 70k | 未读 | 无 | 家族密室；books.csv 备选 |
+| The Murder of Roger Ackroyd | 罗杰疑案 | Agatha Christie | 700L | 75k | 英文在读 87.4% | 有 | 进行中；不可靠叙述 |
 | The Body in the Library | 藏书室女尸 | Agatha Christie | 710L | 50k | 未读 | 无 | 马普尔；短 |
 | Sleeping Murder | 沉睡的谋杀 | Agatha Christie | 720L | 65k | 未读 | 无 | 马普尔；记忆不可靠 |
 | The Murder on the Links | 高尔夫球场命案 | Agatha Christie | 730L | 60k | 中文读完 | 无 | 波洛早期；黑斯廷斯视角 |
@@ -65,13 +65,13 @@ Five Little Pigs 630L · Appointment with Death 680L · Murder on the Links 730L
 | The Sense of an Ending | 终结的感觉 | Julian Barnes | 799L | 45k | 中文读完 | 无 | 短；不可靠叙述，可作 P2 末加餐 |
 | Foundation | 银河帝国：基地 | Isaac Asimov | 830L | 70k | 未读 | 无 | 单元式；设定密集 |
 | To Kill a Mockingbird | 杀死一只知更鸟 | Harper Lee | 870L | 100k | 未读 | 无 | 儿童视角；法庭 |
-| Educated | 你当像鸟飞往你的山 | Tara Westover | 870L | 100k | 未读 | 无 | 回忆录；叙事非虚构 |
-| Harry Potter and the Philosopher's Stone | 哈利·波特与魔法石 | J. K. Rowling | 880L | 77k | 英文在读 2% | 有 | 英文版已上架 |
-| The Lion, the Witch and the Wardrobe | 狮子、女巫和魔衣橱 | C. S. Lewis | 940L | 38k | 未读 | 有 | 纳尼亚全集已上架 |
-| The Hobbit | 霍比特人 | J. R. R. Tolkien | 1000L | 95k | 未读 | 有 | 英文版已上架 |
+| Educated | 你当像鸟飞往你的山 | Tara Westover | 870L | 100k | 未读 | 无 | 回忆录；叙事非虚构；已在计划（P3 换气位） |
+| Harry Potter and the Philosopher's Stone | 哈利·波特与魔法石 | J. K. Rowling | 880L | 77k | 英文在读 2% | 有 | 英文版已上架；已在计划 |
+| The Lion, the Witch and the Wardrobe | 狮子、女巫和魔衣橱 | C. S. Lewis | 940L | 38k | 未读 | 有 | 纳尼亚全集已上架；已在计划 |
+| The Hobbit | 霍比特人 | J. R. R. Tolkien | 1000L | 95k | 未读 | 有 | 英文版已上架；已在计划（P3 托尔金热身） |
 | The Judas Window | 犹大之窗 | John Dickson Carr | — | 60k | 中文读完 | 无 | 密室；法庭推理 |
 | The Tragedy of X | X 的悲剧 | Ellery Queen | — | 80k | 中文读完 | 无 | 古典推理；逻辑链 |
-| Dark Matter | 人生复本 | Blake Crouch | — | 90k | 未读 | 无 | 惊悚；快节奏；P2 换口味 |
+| Dark Matter | 人生复本 | Blake Crouch | — | 90k | 未读 | 无 | 惊悚；快节奏；已在计划（P1 当代换挡） |
 
 ### P3 · 史诗与风格（13 本）
 
@@ -87,7 +87,7 @@ Five Little Pigs 630L · Appointment with Death 680L · Murder on the Links 730L
 | The Hound of the Baskervilles | 巴斯克维尔的猎犬 | Arthur Conan Doyle | — | 60k | 未读 | 有 | 全集已上架，可单读这一本 |
 | Stories of Your Life and Others | 你一生的故事 | Ted Chiang | — | 70k | 未读 | 无 | 短篇；概念密度高 |
 | The Long Goodbye | 漫长的告别 | Raymond Chandler | — | 105k | 未读 | 有 | 硬汉派俚语；难度 4.5 |
-| Maybe You Should Talk to Someone | 也许你该找个人聊聊 | Lori Gottlieb | — | 120k | 未读 | 无 | 回忆录；对话多 |
+| Maybe You Should Talk to Someone | 也许你该找个人聊聊 | Lori Gottlieb | — | 120k | 未读 | 无 | 回忆录；对话多；已在计划（P4） |
 | The Blind Assassin | 盲刺客 | Margaret Atwood | — | 140k | 未读 | 无 | 套层叙事；P4 候选 |
 | Hyperion | 海伯利安 | Dan Simmons | — | 150k | 中文读完 | 无 | 框架叙事；六个故事 |
 

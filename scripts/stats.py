@@ -49,7 +49,7 @@ def _phase_plans() -> dict[str, int]:
 
 
 PLANS = _phase_plans()
-TARGET_WORDS = sum(PLANS.values()) or 1_601_000
+TARGET_WORDS = sum(PLANS.values()) or 1_761_000
 
 
 @dataclass(frozen=True)
@@ -65,10 +65,10 @@ class Phase:
 
 PHASES = (
     Phase("P0", date(2026, 11, 20), date(2026, 11, 30), 999, 99.0, 8_000, "基线期"),
-    Phase("P1", date(2026, 12, 1), date(2027, 5, 31), 6, 4.0, PLANS.get("P1", 275_000), "去敏期"),
-    Phase("P2", date(2027, 6, 1), date(2027, 11, 30), 5, 2.5, PLANS.get("P2", 402_000), "建图期"),
-    Phase("P3", date(2027, 12, 1), date(2028, 5, 31), 4, 1.5, PLANS.get("P3", 524_000), "风格期"),
-    Phase("P4", date(2028, 6, 1), date(2028, 11, 30), 2, 1.0, PLANS.get("P4", 400_000), "沉浸期"),
+    Phase("P1", date(2026, 12, 1), date(2027, 5, 31), 6, 4.0, PLANS.get("P1", 295_000), "去敏期"),
+    Phase("P2", date(2027, 6, 1), date(2027, 11, 30), 5, 2.5, PLANS.get("P2", 497_000), "建图期"),
+    Phase("P3", date(2027, 12, 1), date(2028, 5, 31), 4, 1.5, PLANS.get("P3", 530_000), "风格期"),
+    Phase("P4", date(2028, 6, 1), date(2028, 11, 30), 2, 1.0, PLANS.get("P4", 439_000), "沉浸期"),
 )
 
 

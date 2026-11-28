@@ -1,21 +1,21 @@
 phase,order,title,author,words,lexile,difficulty,status,advantage,role,weread_id,slot
-P1,1,The Murder of Roger Ackroyd,Agatha Christie,75000,700L,3,reading,看过中文,进行中；基线书,3300198565,main
+P1,1,The Murder of Roger Ackroyd,Agatha Christie,75000,700L,3,reading,看过中文,进行中；基线书；不可靠叙述,3300198565,main
 P1,2,Cards on the Table,Agatha Christie,60000,680L,3,queued,未读,波洛；四嫌疑人四侦探；桌边推理,,main
 P1,3,Endless Night,Agatha Christie,70000,700L,3,queued,未读,哥特；不可靠叙述；非系列,,main
-P1,4,Crooked House,Agatha Christie,70000,700L,3,queued,未读,家族密室；叙述者视角；收尾,,main
-P2,1,Harry Potter and the Philosopher's Stone,J. K. Rowling,77000,880L,2.5,queued,看过影视,剧情已知；长篇入门,,main
+P1,4,Dark Matter,Blake Crouch,90000,,3,queued,未读,当代快节奏惊悚科幻；切入现代美式语域与短句,,main
+P2,1,Harry Potter and the Philosopher's Stone,J. K. Rowling,77000,880L,2.5,queued,看过影视,剧情已知；长篇入门；世界观重建,,main
 P2,2,Harry Potter and the Chamber of Secrets,J. K. Rowling,85000,940L,3,queued,看过影视,对话量大；人物关系扩展,,main
-P2,3,"The Lion, the Witch and the Wardrobe",C. S. Lewis,38000,940L,2.5,queued,未读,短篇奇幻；换口气,,main
-P2,4,Prince Caspian,C. S. Lewis,45000,870L,3,queued,未读,中世纪叙事；句法变旧,,main
-P2,5,The Voyage of the Dawn Treader,C. S. Lewis,50000,970L,3,queued,未读,单元式结构；每章一个岛,,main
-P2,6,Harry Potter and the Prisoner of Azkaban,J. K. Rowling,107000,880L,3,queued,未读,十万词长跑；P2 阶段末长跑,,main
-P3,1,Runaway,Alice Munro,84000,,4,queued,未读中文,短篇集；8 篇独立；时间跳跃与留白；P3 开篇换挡,,main
+P2,3,"The Lion, the Witch and the Wardrobe",C. S. Lewis,38000,940L,2.5,queued,未读,短篇奇幻换气；书架已有英文版,,main
+P2,4,Harry Potter and the Prisoner of Azkaban,J. K. Rowling,107000,880L,3,queued,未读,十万词长跑；系列推进,,main
+P2,5,Harry Potter and the Goblet of Fire,J. K. Rowling,190000,880L,3.5,queued,未读,趁热连读；十九万词耐力,,main
+P3,1,The Hobbit,J. R. R. Tolkien,95000,1000L,3.5,queued,未读,托尔金热身；书架已有英文版；平滑过渡到魔戒,,main
 P3,2,The Fellowship of the Ring,J. R. R. Tolkien,180000,860L,4.5,queued,看过影视,史诗开篇；诗歌可整段跳,,main
-P3,3,The Two Towers,J. R. R. Tolkien,155000,860L,4.5,queued,看过影视,双线叙事；长句耐力,,main
-P3,4,The Long Goodbye,Raymond Chandler,105000,,4.5,queued,可能看过影视,硬汉派俚语与省略；最像听力,,main
-P4,1,Harry Potter and the Goblet of Fire,J. K. Rowling,190000,880L,3.5,queued,未读,十九万词耐力；P4 开场,,main
-P4,2,The Return of the King,J. R. R. Tolkien,130000,860L,4.5,queued,看过影视,三部曲收束,,main
-P4,3,Optional Choice (TBD),自选,80000,,4,queued,优先选陌生故事,自选阅读；可按兴趣做简短回顾,,main
+P3,3,Educated,Tara Westover,100000,870L,3.5,queued,未读,当代叙事非虚构回忆录；中土长跑中段换气,,main
+P3,4,The Two Towers,J. R. R. Tolkien,155000,860L,4.5,queued,看过影视,双线叙事；长句耐力；直连 P4 收束,,main
+P4,1,The Return of the King,J. R. R. Tolkien,130000,860L,4.5,queued,看过影视,紧接 P3 末本；三部曲无缝收束,,main
+P4,2,Runaway,Alice Munro,84000,,4,queued,未读中文,短篇集；8 篇独立；时间跳跃与留白,,main
+P4,3,Maybe You Should Talk to Someone,Lori Gottlieb,120000,,3.5,queued,未读,当代回忆录；高密度真实美式对话；衔接未来听说,,main
+P4,4,The Long Goodbye,Raymond Chandler,105000,,4.5,queued,可能看过影视,硬汉派俚语与省略；最像听力（可按兴趣换自选陌生书）,,main
 EXT,1,Steve Jobs,Walter Isaacson,570000,1080L,4,queued,未读,2029 加时第一本（方案 A）,,main
 EXT,2,The Remains of the Day,Kazuo Ishiguro,140000,1350L,5,queued,看过中文,已读中文版，移出主线归入后续书单,,main
 EXT,3,And Then There Were None,Agatha Christie,60000,570L,2,queued,看过中文+英剧,已读中文版，移出主线归入后续书单,,main
@@ -43,3 +43,6 @@ B,4,Holes,Louis Sachar,47000,660L,2,backup,未读,备选：短句锚点,,main
 B,5,Evil Under the Sun,Agatha Christie,60000,600L,2.5,backup,已囤,备选：海岛封闭空间,,main
 B,6,The ABC Murders,Agatha Christie,70000,740L,3,backup,看过中文节目,备选：不作为陌生剧情观察样本,,main
 B,7,The Witches,Roald Dahl,36000,740L,3,missing,看过影视,暂无 EPUB；找到后插在 BFG 之后补读,,
+B,8,Crooked House,Agatha Christie,70000,700L,3,backup,未读,备选：P1 家族密室推理,,main
+B,9,Prince Caspian,C. S. Lewis,45000,870L,3,backup,未读,备选：纳尼亚续篇；喜欢狮子与女巫可顺读,,main
+B,10,The Voyage of the Dawn Treader,C. S. Lewis,50000,970L,3,backup,未读,备选：纳尼亚续篇；单元式结构,,main
