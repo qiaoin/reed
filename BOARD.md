@@ -15,9 +15,9 @@ python3 scripts/stats.py --days 7   # 出周报
 
 | 书名 | 进度 | 读到 | 累计词数 | 累计查词 | 密度 | 阶段参考 |
 |---|---|---:|---:|---:|---:|---:|
-| The Murder of Roger Ackroyd | 87.4% | Chapter 22 | 64,561 | 200 查 / 269 留 | 3.1 /千词 | ≤ 4.0 |
+| The Murder of Roger Ackroyd | 92.4% | Chapter 23 | 68,356 | 200 查 / 276 留 | 2.9 /千词 | ≤ 4.0 |
 
-读完 22 章，剩 5 章 / 约 10k 词。
+读完 23 章，剩 4 章 / 约 6.6k 词。
 
 ---
 
@@ -35,7 +35,8 @@ python3 scripts/stats.py --days 7   # 出周报
 | 2026-11-25 | Roger Ackroyd | 61.7→65.4% | 2,760 | 26 | 0 / — | 16 |  |  | Ch16 16 条绿标；Ch17 开头 2 条未记 |
 | 2026-11-26 | Roger Ackroyd | 66.2→70.9% | 3,510 | 31 | 1 / — | 15 |  |  | Ch17 19 条标记；1 查 + 1 整段 |
 | 2026-11-27 | Roger Ackroyd | 70.9→75.2% | 3,275 | 27 | 2 / — | 14 |  |  | Ch18 读完 + Ch19 约一半；自动行把 Ch19 算成整章，已按半章修正 |
-| 2026-11-28 | Roger Ackroyd | 75.7→87.4% | 8,760 | 59 | 0 / — | 20 |  |  |  |
+| 2026-11-28 | Roger Ackroyd | 75.7→87.4% | 8,760 | 78 | 0 / — | 20 |  |  |  |
+| 2026-11-29 | Roger Ackroyd | 87.4→92.4% | 3,795 | 33 | 0 / — | 7 |  |  |  |
 
 > 基线周只观察。从 Chapter 4 起曾试用「读时先标、章末再挑词」的方法；它是可选读法，不设每章查词数。
 
@@ -55,12 +56,13 @@ python3 scripts/stats.py --days 7   # 出周报
 
 | 📥 排队（参考） | 📖 在读（主线当前一本） | ✅ 本周读完 | 🗄 已放下（不设配额） |
 |---|---|---|---|
-| Cards on the Table | **The Murder of Roger Ackroyd** 87.4% | The Magic Finger、The Giraffe and the Pelly and Me | — |
+| Cards on the Table | **The Murder of Roger Ackroyd** 92.4% | The Magic Finger、The Giraffe and the Pelly and Me、Esio Trot | — |
 | Endless Night | | | |
 
 > 换书池：[SHELF.md](SHELF.md) — 微信读书 40 个书单里筛出的 61 本英文原著候选（读过 / 未读、阶段、Lexile）。
 > 睡前轨（与主线并行，不算 WIP）：**已完成 3/13** — The Magic Finger（30 分钟 / 查 0）、The Giraffe and the Pelly and Me（83 分钟 / 查 0）、Esio Trot（35 分钟 / 查 3）。
-> 下一本：**The Twits**（8k / 750L，预计 3 晚）。顺序见 [BEDTIME.md](BEDTIME.md)。
+> **在读**：Fantastic Mr Fox（9k / 600L）—— 11-27 一晚读到 26%，11 处划线。**The Twits 跳过了**，直接上这本。
+> 顺序见 [BEDTIME.md](BEDTIME.md)。
 
 ---
 
@@ -90,7 +92,8 @@ python3 scripts/stats.py --days 7   # 出周报
 | Ch20 Miss Russell | 3,081 | 9 | 2.9 | ✅ |
 | Ch21 The Paragraph in the Paper | 2,213 | 7 | 3.2 | ✅ |
 | Ch22 Ursula’s Story | 2,386 | 1 | 0.4 | ✅ |
-| Ch23–Ch27 | ~10,400 | 按阅读感受 | — | 未开始 |
+| Ch23 Poirot’s Little Reunion | 3,795 | 7 | 1.8 | ✅ |
+| Ch24–Ch27 | ~6,600 | 按阅读感受 | — | 未开始 |
 
 **本阶段观察**：查词密度、阅读速度和未查标记只用于回看趋势，不作目标线或过关条件；未查标记不能推算全文词汇覆盖率。
 

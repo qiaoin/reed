@@ -2,7 +2,7 @@
 
 > 由 `weread_sync.py` 自动生成。查到就改成黄色，下次同步会从这里消失。
 > 只列词/短语；整句或整段标记不计入。
-> 当前 269 个。
+> 当前 276 个。
 
 ## The Murder of Roger Ackroyd · Chapter 10 The Parlourmaid
 
@@ -197,6 +197,16 @@
 ## The Murder of Roger Ackroyd · Chapter 22 Ursula’s Story
 
 - grasped
+
+## The Murder of Roger Ackroyd · Chapter 23 Poirot’s Little Reunion
+
+- knack
+- stumbling
+- supped
+- ripple
+- drive
+- barmy
+- dictaphone
 
 ## The Murder of Roger Ackroyd · Chapter 5 Murder
 

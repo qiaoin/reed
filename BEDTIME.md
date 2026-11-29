@@ -49,8 +49,8 @@
 | 1 | The Magic Finger ✅ | 2.5k | 560L | 1 | 已完成 |
 | 2 | The Giraffe and the Pelly and Me ✅ | 5k | 740L | 2 | 已完成（11-22 + 11-23 两晚） |
 | 3 | Esio Trot ✅ | 5k | 740L | 2 | 已完成（三晚，35 分钟） |
-| 4 | The Twits | 8k | 750L | 3 | 毒舌，节奏快 |
-| 5 | Fantastic Mr Fox | 9k | 600L | 4 | 电影熟悉 |
+| 4 | The Twits | 8k | 750L | 3 | 毒舌，节奏快（11-27 跳过，先读 Fox） |
+| 5 | Fantastic Mr Fox | 9k | 600L | 4 | **在读 26%**（11-27） |
 | 6 | Billy and the Minpins | 10k | 700L | 4 | 晚期短篇，被低估 |
 | 7 | George's Marvellous Medicine | 11k | 640L | 4–5 | 恶作剧 |
 | 8 | The BFG | 37k | 720L | 15 | Goodreads #3 |
